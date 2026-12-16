@@ -1,6 +1,6 @@
 # Privacy Policy for Look Clock
 
-[English](#english) · [Español](#español)
+[English](#english) · [Español](#es)
 
 ---
 
@@ -36,6 +36,8 @@ If this policy changes (for example, if paid features are added in the future), 
 Questions or suggestions: **dsalcedocias@gmail.com**
 
 ---
+
+<a name="es"></a>
 
 ## Español
 

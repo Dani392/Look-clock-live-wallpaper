@@ -14,7 +14,7 @@ Look Clock es una app gratuita para Android con la que diseñas un reloj sobre t
 - **Fondo animado:** lo que diseñas es lo que ves en el escritorio y en la pantalla de bloqueo.
 - **Compartir looks:** exporta un look e importa los que te envíen tus amigos.
 - **10 looks de ejemplo** para empezar, en español e inglés.
-- **Privada por diseño:** funciona sin conexión y nunca sube tus fotos. Consulta la [política de privacidad](PRIVACY_POLICY.md#español).
+- **Privada por diseño:** funciona sin conexión y nunca sube tus fotos. Consulta la [política de privacidad](PRIVACY_POLICY.md#es).
 
 ## Looks de ejemplo
 
